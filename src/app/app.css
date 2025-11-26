@@ -1,0 +1,4 @@
+:host { display: block; height: 100%; }
+mat-toolbar { position: sticky; top: 0; z-index: 10; }
+.spacer { flex: 1 1 auto; }
+.app-main { padding: 16px; }

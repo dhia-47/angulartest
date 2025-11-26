@@ -1,0 +1,20 @@
+<mat-card>
+  <h2>Connexion</h2>
+
+  <form>
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Email</mat-label>
+      <input matInput name="email" type="email" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Mot de passe</mat-label>
+      <input matInput name="password" type="password" />
+    </mat-form-field>
+
+    <div style="margin-top:8px">
+      <button mat-raised-button color="primary" type="button">Se connecter</button>
+      <button mat-button routerLink="/inscription" type="button">S'inscrire</button>
+    </div>
+  </form>
+</mat-card>
